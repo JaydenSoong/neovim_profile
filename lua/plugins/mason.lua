@@ -1,3 +1,4 @@
+-- lsp 插件
 return {
 	"mason-org/mason.nvim",
 	event = "VeryLazy",

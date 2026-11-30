@@ -1,3 +1,4 @@
+-- 显示目录结构
 return {
     "nvim-tree/nvim-tree.lua",
     dependencies = { "nvim-tree/nvim-web-devicons" },

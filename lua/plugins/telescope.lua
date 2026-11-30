@@ -1,3 +1,4 @@
+--全局查找插件
 return {
     "nvim-telescope/telescope.nvim",
     dependencies = {

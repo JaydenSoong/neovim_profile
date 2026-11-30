@@ -1,3 +1,4 @@
+-- 快速跳转插件
 return {
     "smoka7/hop.nvim",
     opts = {

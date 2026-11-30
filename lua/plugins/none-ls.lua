@@ -1,3 +1,4 @@
+-- 格式化插件
 return {
     "nvimtools/none-ls.nvim",
     dependencies = {

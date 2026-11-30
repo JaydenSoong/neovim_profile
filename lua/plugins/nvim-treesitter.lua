@@ -1,3 +1,4 @@
+-- 代码高亮插件
 return {
     "nvim-treesitter/nvim-treesitter",
     main = "nvim-treesitter.configs",
