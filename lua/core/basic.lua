@@ -4,7 +4,7 @@ vim.opt.relativenumber = true --show relative line number
 
 vim.opt.cursorline = true --highlight current line
 
-vim.opt.colorcolumn = "90" --highlight No.80 column to warnning max width
+vim.opt.colorcolumn = "100" --highlight No.80 column to warnning max width
 
 vim.opt.expandtab = true -- use <Tab> to space
 vim.opt.tabstop = 4 --set tabspace width to 4
